@@ -9,7 +9,7 @@ const Resume = () => {
       designation: "Senior Software Engineer II",
       organization: "JP Morgan Chase",
       description:
-        "Working as developer for conneted commerce line of business to develop and enhance features for applications like collect and deposit & payroll enrollment.",
+        "Working as developer for conneted commerce line of business to develop and enhance features for applications like collect and deposit & payroll enrollment. Mordernizing business payment customer application to find out eligible products and related transaction details.",
       workPeriod: "21st July 2025 - Present",
     },
     {
@@ -36,7 +36,7 @@ const Resume = () => {
       designation: "Senior Software Developer",
       organization: "Accenture (India)",
       description:
-        "Develop nad enhance functionalities for an up-stream/down-stream application.",
+        "Develop and enhance functionalities for an up-stream/down-stream application.",
       workPeriod: "24th September 2021 - 11th April 2023",
     },
     {
@@ -240,7 +240,7 @@ const Resume = () => {
             <div className="social-icons">
               <a
                 className="social-icon"
-                href="https://www.linkedin.com/in/dipan-mandal-a04418132"
+                href="https://www.linkedin.com/in/dipan-dev"
                 target="_blank"
               >
                 <i className="fab fa-linkedin-in"></i>
